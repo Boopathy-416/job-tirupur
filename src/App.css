@@ -1,0 +1,23 @@
+
+
+
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Optional: If you WANT a thin, custom colored scrollbar instead of hiding it */
+.custom-scrollbar::-webkit-scrollbar {
+  height: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #facc15; /* yellow-400 */
+  border-radius: 10px;
+}
+

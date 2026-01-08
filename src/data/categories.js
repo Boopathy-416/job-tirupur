@@ -1,0 +1,16 @@
+export const categories = [
+  "All",
+  "Civil Worker",
+  "CNC Operator",
+  "Computer Operator",
+  "Fabrication Worker",
+  "Fitter",
+  "Institutional Support Staff",
+  "Logistics & Warehouse Worker",
+  "Machine Mechanic",
+  "Packaging Associate",
+  "Painter",
+  "Plumber",
+  "Security Personnel",
+  "Textile Mill Worker",
+];
